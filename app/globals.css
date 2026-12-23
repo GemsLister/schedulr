@@ -2,10 +2,12 @@
 
 @theme inline {
   --color-primary: #15803D;
+  --color-primary-hover: #147638;
   --color-emerald: #16A34A;
   --color-sage: #86B99A;
   --color-light-green: #DCFCE7;
   --color-background: #F0FDF4;
+  --color-background-hover: #d2efdb;
   --color-dark-green: #14532D;
   --font-sans: var(--font-nunito-sans);
 }
@@ -13,4 +15,10 @@
 body {
   background: var(--color-background);
   font-family: var(--font-sans), sans-serif;
+}
+
+button {
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s;
 }
