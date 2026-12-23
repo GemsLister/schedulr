@@ -13,8 +13,10 @@ export const PasswordInput = ({ label, ...props }: PasswordInputProps) => {
   const id = useId();
 
   return (
-    <div>
-      <label htmlFor={id}>{label}</label>
+    <div className="flex flex-col gap-2">
+      <label htmlFor={id} className="font-bold text-dark-green">
+        {label}
+      </label>
       <div {...props}>
         <input
           id={id}
