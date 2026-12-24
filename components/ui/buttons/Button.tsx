@@ -4,7 +4,7 @@ import Image, { type StaticImageData } from "next/image";
 const variants = {
   primary: "bg-primary text-background hover:bg-primary-hover",
   secondary:
-    "bg-background text-dark-green border border-dark-green hover:bg-primary hover:text-background",
+    "bg-background text-dark-green border border-dark-green hover:bg-background-hover",
   google:
     "flex justify-center bg-background text-dark-green border border-dark-green gap-2 hover:bg-background-hover",
 };
