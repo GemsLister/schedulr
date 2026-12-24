@@ -31,7 +31,7 @@ export const LoginForm = () => {
 
       <p className="text-center text-dark-green my-3 font-bold">Or</p>
       {/* Inputs */}
-      <div className="flex flex-col gap-3 mb-8">
+      <div className="flex flex-col gap-3 mb-5">
         <Input
           label="Email"
           type="email"
@@ -44,6 +44,12 @@ export const LoginForm = () => {
           placeholder="Enter your password"
           className="flex justify-between border border-slate-600 p-2 rounded-xl"
         />
+        <Link
+          href="/auth/forgot-password"
+          className="text-right font-bold text-dark-green"
+        >
+          Forgot password?
+        </Link>
       </div>
       {/* Buttons */}
       <div className="flex flex-col gap-2">
