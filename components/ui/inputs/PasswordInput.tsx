@@ -13,18 +13,18 @@ export const PasswordInput = ({ placeholder, ...props }: InputProps) => {
   return (
     <div className="flex flex-col gap-2">
       <label>Password</label>
-      <div className="flex justify-between border border-slate-500 rounded-lg p-2">
+      <div className="flex justify-between border border-slate-500 rounded-lg p-1.5">
         <input
           {...props}
           placeholder={placeholder}
           type={show ? "text" : "password"}
-          className="outline-none text-muted-foreground"
+          className="outline-none text-muted-foreground text-sm w-full"
         />
         <button type="button" onClick={() => setShow((prev) => !prev)}>
           {show ? (
-            <Eye className="text-muted-foreground" />
+            <Eye className="text-muted-foreground size-5.5" />
           ) : (
-            <EyeOff className="text-muted-foreground" />
+            <EyeOff className="text-muted-foreground size-5.5" />
           )}
         </button>
       </div>

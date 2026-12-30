@@ -12,7 +12,7 @@ export const Input = ({ label, placeholder, ...props }: InputProps) => {
       <input
         {...props}
         placeholder={placeholder}
-        className="border border-slate-500 p-2 rounded-lg"
+        className="border border-slate-500 p-1.5 rounded-lg text-sm"
       />
     </div>
   );
