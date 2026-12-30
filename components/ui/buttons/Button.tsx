@@ -16,7 +16,7 @@ export const Button = ({
   ...props
 }: ButtonProps) => {
   return (
-    <button {...props} className={`${variants[variant]} rounded-lg p-3`}>
+    <button {...props} className={`${variants[variant]} rounded-lg p-2`}>
       {children}
     </button>
   );
